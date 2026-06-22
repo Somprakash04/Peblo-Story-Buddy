@@ -1,0 +1,15 @@
+{
+  "id": "pip-001",
+  "title": "Pip's Lost Gear",
+  "content": "Once upon a time, in a bright and shiny robot city, lived a little robot named Pip. Pip loved to help everyone! One morning, Pip woke up and realized he was missing his favorite blue gear. Oh no! He looked under his metal bed. He looked inside his charging box. Finally, he found it hanging on a shiny magnetic tree! Pip was so happy to have his gear back.",
+  "quiz": {
+    "question": "What colour was Pip the Robot's lost gear?",
+    "options": [
+      "Red",
+      "Green",
+      "Blue",
+      "Yellow"
+    ],
+    "answer": "Blue"
+  }
+}
